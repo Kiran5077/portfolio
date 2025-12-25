@@ -48,17 +48,6 @@ const projects = [
   },
 
   {
-    title: "Background Color Changer",
-    tag: "JavaScript • Mini Project",
-    desc: "Interactive background color changer using JavaScript with smooth transitions and user controls.",
-    image: "/bg.jpeg",
-    github: "https://github.com/Kiran5077/bgchange",
-    live: "https://bgchange-beryl.vercel.app/",
-    color: "#ec4899",
-    bg: "bg-gradient-to-br from-pink-900/20 to-black",
-  },
-
-  {
     title: "Assignment Tracker System",
     tag: "Full Stack • University Project",
     desc: "University assignment tracking system for students and faculty with uploads, deadlines, and grading workflow.",
